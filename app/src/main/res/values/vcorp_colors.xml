@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- VCorp Multiverse Edition: original blue/yellow identity with portal accents -->
+    <color name="vcorp_space">#151C2B</color>
+    <color name="vcorp_panel">#26313C</color>
+    <color name="vcorp_blue">#2588FF</color>
+    <color name="vcorp_yellow">#FFDA24</color>
+    <color name="vcorp_portal">#BAFF46</color>
+    <color name="vcorp_text">#EAFFC7</color>
+</resources>
