@@ -3,8 +3,18 @@
     android:layout_width="match_parent" android:layout_height="match_parent"
     android:orientation="vertical" android:padding="14dp">
 
-    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:text="VEbalist" android:textStyle="bold" android:textSize="26sp"/>
+    <!-- Multiverse branding banner; all existing seller controls remain below -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@color/vcorp_space"
+        android:padding="12dp" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="V CORP  /  VEbalist" android:textColor="@color/vcorp_yellow"
+            android:textStyle="bold" android:textSize="23sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="MULTIVERSE EDITION  •  HUMAN-IN-COMMAND"
+            android:textColor="@color/vcorp_portal" android:textSize="11sp"
+            android:letterSpacing="0.08"/>
+    </LinearLayout>
 
     <TextView android:id="@+id/statusText" android:layout_width="match_parent"
         android:layout_height="wrap_content" android:text="Configure backend, then import a batch."
